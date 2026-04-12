@@ -1,0 +1,30 @@
+<odoo>
+    <record id="module_category_bsecura" model="ir.module.category">
+        <field name="name">Bsecura</field>
+        <field name="sequence">40</field>
+    </record>
+
+    <record id="group_bsecura_domain_manager" model="res.groups">
+        <field name="name">Bsecura Domain Manager</field>
+        <field name="category_id" ref="bsecura_security.module_category_bsecura"/>
+        <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+    </record>
+
+    <record id="group_bsecura_supervisor" model="res.groups">
+        <field name="name">Bsecura Supervisor</field>
+        <field name="category_id" ref="bsecura_security.module_category_bsecura"/>
+        <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+    </record>
+
+    <record id="group_bsecura_officer" model="res.groups">
+        <field name="name">Bsecura Officer/Agent</field>
+        <field name="category_id" ref="bsecura_security.module_category_bsecura"/>
+        <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+    </record>
+
+    <record id="group_bsecura_readonly_auditor" model="res.groups">
+        <field name="name">Bsecura Read-only Auditor</field>
+        <field name="category_id" ref="bsecura_security.module_category_bsecura"/>
+        <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+    </record>
+</odoo>

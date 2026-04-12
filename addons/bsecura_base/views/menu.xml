@@ -1,0 +1,12 @@
+<odoo>
+    <menuitem id="menu_bsecura_root" name="Bsecura" sequence="10"/>
+
+    <menuitem id="menu_bsecura_config" name="Configuration" parent="menu_bsecura_root" sequence="100"/>
+    <menuitem
+        id="menu_bsecura_sites"
+        name="Sites"
+        parent="menu_bsecura_config"
+        action="action_bsecura_site"
+        sequence="10"
+    />
+</odoo>
