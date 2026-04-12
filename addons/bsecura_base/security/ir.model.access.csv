@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_bsecura_site_user,bsecura.site user,model_bsecura_site,base.group_user,1,0,0,0
+access_bsecura_site_manager,bsecura.site manager,model_bsecura_site,bsecura_security.group_bsecura_domain_manager,1,1,1,1
+access_bsecura_site_supervisor,bsecura.site supervisor,model_bsecura_site,bsecura_security.group_bsecura_supervisor,1,1,1,0
+access_bsecura_site_auditor,bsecura.site auditor,model_bsecura_site,bsecura_security.group_bsecura_readonly_auditor,1,0,0,0
